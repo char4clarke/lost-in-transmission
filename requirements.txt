@@ -1,0 +1,31 @@
+
+# Audio processing
+numpy==1.26.4
+pyarrow==25.0.1
+soundfile==0.14.0
+scipy==1.17.1
+torch==2.2.2
+torchaudio==2.2.2
+
+# Speech recognition
+faster-whisper==1.2.1
+jiwer==4.0.0
+
+# Machine translation
+huggingface_hub==0.36.2
+transformers==4.44.2
+sentencepiece==0.2.0
+safetensors==0.8.0
+sacrebleu==2.6.0
+tokenizers==0.19.1
+
+# Zero-Ping reconstruction
+-e ./external/Zero-Ping
+
+# Additional dependencies with tested versions
+av==18.1.1
+ctranslate2==4.9.0
+einops==0.8.2
+einx==0.4.3
+onnxruntime==1.23.2
+vector-quantize-pytorch==1.25.2

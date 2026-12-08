@@ -1,0 +1,1625 @@
+{
+  "settings": {
+    "count": 200,
+    "loss_rates": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "gaps": [
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "seed": 20261122
+  },
+  "samples": {
+    "covost_0": {
+      "sample": "covost_0",
+      "transcript": "The new patch is less invasive than the old one, but still causes regressions.",
+      "german_translation": "Das neue Pflaster ist weniger invasiv als das alte, f\u00fchrt aber immer noch zu R\u00fcckf\u00e4llen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17893917.mp3",
+      "wav_sha256": "7af48b1efc149821daf6e88074d6f7cd717337134fb74b251bbc62207ad58f3a"
+    },
+    "covost_1": {
+      "sample": "covost_1",
+      "transcript": "How is Mozilla going to handle ambiguities like queue and cue?",
+      "german_translation": "Wie geht Mozilla mit Doppeldeutigkeiten um, wie bei \u201equeue\u201c und \u201ecue\u201c?",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17561821.mp3",
+      "wav_sha256": "0401186fbd6081a98b084fbe1bd304ad55a953a06a246c895efa30d891f2bfa9"
+    },
+    "covost_2": {
+      "sample": "covost_2",
+      "transcript": "Sauce for the goose is sauce for the gander.",
+      "german_translation": "Was dem einen recht ist, ist dem anderen billig.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18064497.mp3",
+      "wav_sha256": "cf72e2dd0ded61ae68cced0c02cbfcb512843930514abf57c74e77c2cf76ae28"
+    },
+    "covost_3": {
+      "sample": "covost_3",
+      "transcript": "Groves started writing songs when she was four years old.",
+      "german_translation": "Groves hat mit vier Jahren angefangen, Lieder zu schreiben.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18902772.mp3",
+      "wav_sha256": "73bdcd794302972a5b6154fcb49dfade4c241584a37bcf1405ec851cda084b08"
+    },
+    "covost_4": {
+      "sample": "covost_4",
+      "transcript": "It is a member theater of the Union of the Theatres of Europe.",
+      "german_translation": "Das Theater ist Mitglied der \u201eUnion of the Theatres of Europe\u201c.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_20141506.mp3",
+      "wav_sha256": "57e159ce5a49da6f18d47fb575e1f9514f37ddf690fd1696bc804e148c6c2588"
+    },
+    "covost_5": {
+      "sample": "covost_5",
+      "transcript": "The immersion in hot water also kills the silkworm pupa.",
+      "german_translation": "Durch das Eintauchen in hei\u00dfes Wasser wird au\u00dferdem die Puppe der Seidenraupe get\u00f6tet.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19595713.mp3",
+      "wav_sha256": "e90ba771f463897c85680c9752f0d4c842f03e90753a60e81cad87dc95797953"
+    },
+    "covost_6": {
+      "sample": "covost_6",
+      "transcript": "The attack on our root server overstrained our senior administrator.",
+      "german_translation": "Der Angriff auf unseren Root-Server hat unseren Senior-Administrator \u00fcberfordert.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18125649.mp3",
+      "wav_sha256": "0bf346f1b27f691c22d920449d3946fde5b660d1010f39c1abd48c3f47dc804e"
+    },
+    "covost_7": {
+      "sample": "covost_7",
+      "transcript": "Although she had flowers and applause, Mavis said she was not content.",
+      "german_translation": "Obwohl sie Blumen und Beifall bekam, sagte Mavis, dass sie nicht zufrieden war.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19706560.mp3",
+      "wav_sha256": "898a1a43044f30c732b8ce26b2897974140e88d4c0f23d7d5b06837706586c44"
+    },
+    "covost_8": {
+      "sample": "covost_8",
+      "transcript": "\"Alston commented that he felt the cartoonist \"\"might have had some racial intent\"\".\"",
+      "german_translation": "Alston meinte, er habe das Gef\u00fchl, dass der Cartoonist \u201em\u00f6glichweise rassistische Absichten\u201c hatte.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18891931.mp3",
+      "wav_sha256": "929165eeda0b4ecad9b963a5cf4200870bb1472df1a4e425ee38927dfab6d943"
+    },
+    "covost_9": {
+      "sample": "covost_9",
+      "transcript": "Doing a handstand needs a lot of practice to learn.",
+      "german_translation": "Um einen Kopfstand machen zu k\u00f6nnen, muss man viel \u00fcben.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_15735183.mp3",
+      "wav_sha256": "6a331c341a04df56f3fb33bcf62f141ae62f4d2d205898f867f1ff0c4b327142"
+    },
+    "covost_10": {
+      "sample": "covost_10",
+      "transcript": "Man in red tshirt and baseball cap viewed from above he is has a pile of posters",
+      "german_translation": "Der Mann im roten T-Shirt und mit der Baseballkappe, den man von oben sieht, hat einen Stapel Poster.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_12677.mp3",
+      "wav_sha256": "e5c76d08ef3b22a75d842cd6c7041c786b1dc09b7ab5da8501bd1e4b17a548bb"
+    },
+    "covost_11": {
+      "sample": "covost_11",
+      "transcript": "After experiencing a mind-blowing sensual orgy, Mike was sure he had taken an overdose.",
+      "german_translation": "Nachdem er einen irren Sinnesrausch erlebte, war sich Mike sicher, dass er eine \u00dcberdosis genommen hatte.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_601141.mp3",
+      "wav_sha256": "5a188a85131f3c6f99d3706c8bcd6ee50f01922c8bbcc46818fbe8113df668c4"
+    },
+    "covost_12": {
+      "sample": "covost_12",
+      "transcript": "Religious festivals include the Muslim Eids and the Christian Christmas and Easter.",
+      "german_translation": "Zu religi\u00f6sen Feiertagen geh\u00f6ren das islamische Opferfest Eid und das christliche Weihnachten und Ostern.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19688238.mp3",
+      "wav_sha256": "b39adca66caee7e6eb12f32afde8c9a03892d8d19b86275e566e39c2c934ffed"
+    },
+    "covost_13": {
+      "sample": "covost_13",
+      "transcript": "Charles looked on, angry that there was nothing he could do.",
+      "german_translation": "Charles schaute zu und war w\u00fctend, dass er nichts tun konnte.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17941982.mp3",
+      "wav_sha256": "ff3d4f39289a6cc9fe5b176b8e658cd23d5db7cda9558772f0dced8b3da1d5eb"
+    },
+    "covost_14": {
+      "sample": "covost_14",
+      "transcript": "It connects Sibi with Quetta both by road and railway.",
+      "german_translation": "Verbindet Sibi und Quetta sowohl \u00fcber Stra\u00dfe als auch Schiene.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19740330.mp3",
+      "wav_sha256": "c07e2fc806117c09d2e2fe31c497c50e05d698c3a4a81fdbf2748af75e8902bc"
+    },
+    "covost_15": {
+      "sample": "covost_15",
+      "transcript": "In spite of this, I still believed that there were men in Mars.",
+      "german_translation": "Trotz allem glaubte ich immer noch daran, dass es Menschen auf dem Mars gibt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_193576.mp3",
+      "wav_sha256": "e01fc859f76b92455422bc80cfc14022c5710a5aaac3abafd81237bf17d712f8"
+    },
+    "covost_16": {
+      "sample": "covost_16",
+      "transcript": "The land was ruined, and I had to find some other way to earn a living.",
+      "german_translation": "Das Land war zerst\u00f6rt und ich musste einen anderen Weg finden, um Geld zu verdienen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_635431.mp3",
+      "wav_sha256": "79f4aad437534795b5129b7f4b543a3e5065c6be82db758d41e4c9452751e3cc"
+    },
+    "covost_17": {
+      "sample": "covost_17",
+      "transcript": "You should see the other guy, specifically, how good at fighting he is.",
+      "german_translation": "Du solltest den anderen Typ sehen, vor allem wie gut er im K\u00e4mpfen ist.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_86584.mp3",
+      "wav_sha256": "fc8dead05d61a32e11d3cd2b23a30cd487f2aa60f73c23b21db53cbb3dc3e887"
+    },
+    "covost_18": {
+      "sample": "covost_18",
+      "transcript": "Lorenz is listed as a Swiss heritage site of national significance.",
+      "german_translation": "Lorenz ist Schweizer Welterbe mit nationaler Bedeutung.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18987361.mp3",
+      "wav_sha256": "a656c3e18311c2d78c473807685f79afc02823b11f22280bdc3d5cbb75407623"
+    },
+    "covost_19": {
+      "sample": "covost_19",
+      "transcript": "We should not take for granted how fortunate we have been.",
+      "german_translation": "Wir sollten unser Gl\u00fcck nicht als selbstverst\u00e4ndlich betrachten.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18277778.mp3",
+      "wav_sha256": "cdccd6352a23e444dd0d3ea09ee5d6191a8407bf4cbc473cc78a621b5f792d31"
+    },
+    "covost_20": {
+      "sample": "covost_20",
+      "transcript": "The farmer works the soil and produces grain.",
+      "german_translation": "Der Bauer bearbeitet den Boden und erntet Getreide.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18319767.mp3",
+      "wav_sha256": "bc9883529b0c7c5296c2c3a96f7d6e37c9da34d51445aafca40d491da1c602a0"
+    },
+    "covost_21": {
+      "sample": "covost_21",
+      "transcript": "\"Since I've gotten a dog, the regular visits of the fox have stopped.\"",
+      "german_translation": "Seitdem ich einen Hund habe, haben die regelm\u00e4\u00dfigen Besuche des Fuchses aufgeh\u00f6rt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17913515.mp3",
+      "wav_sha256": "1e941dfabbbaf93a48d2666e57d0f9afad6b9472fa5a1235adc9bd1ed38b43bc"
+    },
+    "covost_22": {
+      "sample": "covost_22",
+      "transcript": "\"\"\"The wind told me that you know about love\"\" the boy said to the sun.\"",
+      "german_translation": "\u201eDer Wind sagte mir, dass du die Liebe kennst\u201c, wandte sich der J\u00fcngling an die Sonne.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_159192.mp3",
+      "wav_sha256": "9cf658ddfe9dac8d874b269fe4b4695c47967e86422fa633fd10e674ee9504b7"
+    },
+    "covost_23": {
+      "sample": "covost_23",
+      "transcript": "It seemed to him that it fell to earth about one hundred miles east of here.",
+      "german_translation": "Es schien ihm, als w\u00e4re es ungef\u00e4hr 160 km \u00f6stlich von hier auf die Erde gefallen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_217612.mp3",
+      "wav_sha256": "a70ac6bd8baad85c821e32755d004ddbc3554d5d240ee3dea19981215ac6ab3f"
+    },
+    "covost_24": {
+      "sample": "covost_24",
+      "transcript": "He took the fourth part and handed it to the monk.",
+      "german_translation": "Er nahm das vierte St\u00fcck und \u00fcberreichte es dem M\u00f6nch.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_16327.mp3",
+      "wav_sha256": "ced6169af6d33c90aac7b3be7740f4d98efb2ee4666924fba2a0c4e60735b399"
+    },
+    "covost_25": {
+      "sample": "covost_25",
+      "transcript": "He is a right-handed batsman and a left-arm slow bowler.",
+      "german_translation": "Er ist ein rechtsh\u00e4ndiger Schl\u00e4ger und ein linksh\u00e4ndiger Werfer.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19992991.mp3",
+      "wav_sha256": "0cbdb12fe6679719c41bcc1e92820a1f13c634e2618d109c005126659b7fd8e2"
+    },
+    "covost_26": {
+      "sample": "covost_26",
+      "transcript": "All of this activity in Milwaukee was in no way unique.",
+      "german_translation": "All diese Aktivit\u00e4ten in Milwaukee waren in keinerlei Hinsicht einmalig.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19658862.mp3",
+      "wav_sha256": "dcb7376561625bc513c074ccd5815b4fc043ed918f94432658be06ff93a50771"
+    },
+    "covost_27": {
+      "sample": "covost_27",
+      "transcript": "Thai dancers happily going through their steps in unison.",
+      "german_translation": "Thai-T\u00e4nzer gehen ihre Schritte gerne unisono durch.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_125399.mp3",
+      "wav_sha256": "91c1635534df0bb57e7e5e80715de3478ea49ed1a035d155cfc6a6682d1d44d9"
+    },
+    "covost_28": {
+      "sample": "covost_28",
+      "transcript": "\"Luckily, the dagger couldn't penetrate the bullet proof vest.\"",
+      "german_translation": "Der Dolch konnte die kugelsichere Weste gl\u00fccklicherweise nicht durchdringen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_1738082.mp3",
+      "wav_sha256": "674ec14aa7bc90bec9950698c849bbe3c5470e4f62305b1c9b3ebb36d4633a99"
+    },
+    "covost_29": {
+      "sample": "covost_29",
+      "transcript": "\"The borough was named for the area's terrain.\"",
+      "german_translation": "Der Bezirk wurde nach dem Gel\u00e4nde der Gegend benannt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19990194.mp3",
+      "wav_sha256": "95823c55ad6b4ab8c84795a17598db9d9a0f5f7da49fcb7a59d6f58596e72c0d"
+    },
+    "covost_30": {
+      "sample": "covost_30",
+      "transcript": "\"He is currently a member of investment bank Jefferies' Global Senior Advisory Board.\"",
+      "german_translation": "Er ist derzeit ein Mitglied von Jefferies Investmentbank Global Senior Advisory Board.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18945888.mp3",
+      "wav_sha256": "b132691a2fa7e0f63976e8df1e55ab264cdf698b8add4e0593b99d347150cd1e"
+    },
+    "covost_31": {
+      "sample": "covost_31",
+      "transcript": "To increase his popularity in public-opinion polls, the politician started a campaign.",
+      "german_translation": "Der Politiker startete eine Kampagne, um seine Popularit\u00e4t bei Meinungsumfragen zu steigern.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17390325.mp3",
+      "wav_sha256": "c258e5ed7b19f741c1c83a81c75506902038cd005a79f7292bd4a349e608fda5"
+    },
+    "covost_32": {
+      "sample": "covost_32",
+      "transcript": "Unique designs and color combinations have been used to commemorate special competitions.",
+      "german_translation": "Einmalige Designs und Farbkombinationen wurden verwendet, um spezielle Wettbewerbe zu zelebrieren.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19691260.mp3",
+      "wav_sha256": "c81451a0fa8de3d9867f19915924b41f900fadd04233d39d39da05385e97d1f0"
+    },
+    "covost_33": {
+      "sample": "covost_33",
+      "transcript": "More discussion is needed on how it will be financed.",
+      "german_translation": "Es bedarf weiterer Gespr\u00e4che dar\u00fcber, wie es finanziert wird.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18599794.mp3",
+      "wav_sha256": "d4420de539c0b5205561ba23bcdca22aab93f687369687c994071a16e7d4ec25"
+    },
+    "covost_34": {
+      "sample": "covost_34",
+      "transcript": "A soldier wearing a pink scarf peers out of the top of a vehicle.",
+      "german_translation": "Ein Soldat, der ein rosafarbenes Halstuch tr\u00e4gt, schaut aus dem Dach eines Fahrzeugs.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_173227.mp3",
+      "wav_sha256": "985212ac6b838ba9f1fc70f1c4d8c20e8f7965593ef44d15c765db0b1764b975"
+    },
+    "covost_35": {
+      "sample": "covost_35",
+      "transcript": "The boy was also saddened; his friend was in pursuit of his destiny.",
+      "german_translation": "Der Junge war auch traurig; sein Freund verfolgte sein Schicksal.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_590018.mp3",
+      "wav_sha256": "eb5b41deff1df0a6061138bf198ed8e98ba3e3c6b8e27c24062f7ba538025c66"
+    },
+    "covost_36": {
+      "sample": "covost_36",
+      "transcript": "The line appears today on the Tube Map as an orange stripe.",
+      "german_translation": "Heute erscheint die Linie auf dem U-Bahn-Plan als orangefarbener Streifen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19670349.mp3",
+      "wav_sha256": "a0ef853353bfa114234132740cf242fb3b78bd004488ce892c13524e1f8978f5"
+    },
+    "covost_37": {
+      "sample": "covost_37",
+      "transcript": "\"Every day was there to be lived or to mark one's departure from this world.\"",
+      "german_translation": "Jeder Tag war da, um gelebt zu werden oder um seinen Abschied von der Welt zu kennzeichnen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_188461.mp3",
+      "wav_sha256": "5feef3fba97b1d3bb0ab821b7176467e218b255d304a3a109054a46b87417977"
+    },
+    "covost_38": {
+      "sample": "covost_38",
+      "transcript": "Potato crisps are thinly sliced fried potatoes, eaten as a snack",
+      "german_translation": "Kartoffelchips sind in d\u00fcnne Scheiben geschnittene Bratkartoffeln, die als Snack gegessen werden",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18330830.mp3",
+      "wav_sha256": "0561b6a99183fea52eef1f2932c2e1f09225cad58a308a46f660f7310efa36bd"
+    },
+    "covost_39": {
+      "sample": "covost_39",
+      "transcript": "Throughout the entire day we will be on the lookout for our enemies.",
+      "german_translation": "Den ganzen Tag \u00fcber werden wir nach unseren Feinden Ausschau halten.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_78672.mp3",
+      "wav_sha256": "3ca38341e4ea2e4506db4944c676c7d4d603c52372328d6e7bf4d8ffb4dac292"
+    },
+    "covost_40": {
+      "sample": "covost_40",
+      "transcript": "With no weapons, the only attack option open to him was aerial ramming.",
+      "german_translation": "Die einzige Angriffsm\u00f6glichkeit ohne Waffen, die ihm offen stand, war das Rammen aus der Luft.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19087733.mp3",
+      "wav_sha256": "daead0346313638e4d6faa267d2a10d83f676d38f00445d8f0f46e82977b0ae0"
+    },
+    "covost_41": {
+      "sample": "covost_41",
+      "transcript": "Sunburn can be avoided by applying sunscreen or by staying in the shadows.",
+      "german_translation": "Sonnenbrand kann durch Auftragen von Sonnenschutzmittel oder Verweilen im Schatten vermieden werden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18127728.mp3",
+      "wav_sha256": "7091f79f3fb436db6e39d2b2a7ac8599f4c57bdfc78208205148d6f621e33489"
+    },
+    "covost_42": {
+      "sample": "covost_42",
+      "transcript": "Since leaving office, he has also attended a number of other events of significance.",
+      "german_translation": "Er hat seit seinem Ausscheiden aus dem Amt auch an verschiedenen weiteren bedeutenden Veranstaltungen teilgenommen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19704043.mp3",
+      "wav_sha256": "4bfa7dd9d4c123bfc28e38b0d95765842519097f3b88237d57673174860d4848"
+    },
+    "covost_43": {
+      "sample": "covost_43",
+      "transcript": "She also taught journalism at the University of California at Berkeley.",
+      "german_translation": "Sie unterrichtete auch Journalismus an der University of California in Berkeley.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_20115558.mp3",
+      "wav_sha256": "e33067d3218689ed822469c5453f0a56a7fdbadda2d71f96671bbe34a5dfe74e"
+    },
+    "covost_44": {
+      "sample": "covost_44",
+      "transcript": "The University is a member of several organizations of colleges and universities.",
+      "german_translation": "Die Universit\u00e4t ist Mitglied mehrerer Organisationen von Hochschulen und Universit\u00e4ten.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19261373.mp3",
+      "wav_sha256": "d749a2ebac4ea775745498564445c5fcbceb63d17055aa815ead76a8ab6fc32f"
+    },
+    "covost_45": {
+      "sample": "covost_45",
+      "transcript": "The completed chartering contract is known as a charter party.",
+      "german_translation": "Der abgeschlossene Chartervertrag ist bekannt als Frachtvertrag.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19624013.mp3",
+      "wav_sha256": "f144977425c52295dc19530326c265fcf358c3bec55fb45f83b598474e3302af"
+    },
+    "covost_46": {
+      "sample": "covost_46",
+      "transcript": "With the change in ownership, the company ceased most of its book publishing efforts.",
+      "german_translation": "Das Unternehmen stellte mit dem Eigent\u00fcmerwechsel den Gro\u00dfteil seiner Buchverlagst\u00e4tigkeiten ein.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19735704.mp3",
+      "wav_sha256": "80f4ed3d0842dd9bca976700550ee3b70ff9df543f77c8828a0230374efbd3db"
+    },
+    "covost_47": {
+      "sample": "covost_47",
+      "transcript": "You will need to know to build your own custom environment.",
+      "german_translation": "Sie m\u00fcssen wissen, wie Sie Ihre ganz pers\u00f6nliche Umgebung erstellen k\u00f6nnen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_561715.mp3",
+      "wav_sha256": "180945e04a3b407b4cb6c0dbd5fecf1087ce7dd0bddb4684dad1d8bd054969c9"
+    },
+    "covost_48": {
+      "sample": "covost_48",
+      "transcript": "An awesome picture of a young woman jumping in the air",
+      "german_translation": "Ein tolles Bild von einer jungen Frau, die in die Luft springt",
+      "dataset": "covost",
+      "source_id": "common_voice_en_130023.mp3",
+      "wav_sha256": "b2ddae2d7ada438170da7b7a65249ebeb3ae1964e0cfb1476d4faeb62417da03"
+    },
+    "covost_49": {
+      "sample": "covost_49",
+      "transcript": "Some concurrent programming models include coprocesses and deterministic concurrency.",
+      "german_translation": "Einige gleichlaufende Programmierungsmodelle umfassen Coprozesse und deterministische Parallelit\u00e4t.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19683021.mp3",
+      "wav_sha256": "f260d9275d7cf6adcb93922c26b8ce0d7561ad5dbfec032825cbadeecec2d9a2"
+    },
+    "covost_50": {
+      "sample": "covost_50",
+      "transcript": "The final medal tally was led by host Vietnam, followed by Thailand and Indonesia.",
+      "german_translation": "Die abschlie\u00dfende Medaillenspiegel wurde von Gastgeber Vietnam angef\u00fchrt, gefolgt von Thailand und Indonesien.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18741815.mp3",
+      "wav_sha256": "264de3f0acd3c32c3403f550bf01d2ab1cbd16c9ddbcafa1be89c0caf144206a"
+    },
+    "covost_51": {
+      "sample": "covost_51",
+      "transcript": "Originally, the finale for the sixth season was promoted as a cliff-hanger.",
+      "german_translation": "Urspr\u00fcnglich wurde das Finale der sechsten Staffel als Cliffhanger beworben.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19445993.mp3",
+      "wav_sha256": "962c300d3114113503341df8596ea0dd359e5b79f05917c007c5a7f1b4934143"
+    },
+    "covost_52": {
+      "sample": "covost_52",
+      "transcript": "At these dimensions, it is large enough to be seen from space.",
+      "german_translation": "Bei diesen Dimensionen ist er gro\u00df genug, um vom Weltall gesehen zu werden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18842868.mp3",
+      "wav_sha256": "48384fc49558fb6f96a80591e631c106f6b66479a7d5abd44f99ae2d93050159"
+    },
+    "covost_53": {
+      "sample": "covost_53",
+      "transcript": "The Internet is built upon many protocols which complement each other perfectly.",
+      "german_translation": "Das Internet wird auf vielen Protokollen gebildet, die sich perfekt erg\u00e4nzen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18019655.mp3",
+      "wav_sha256": "9f92a97d518cffca46863eb66bc1f3e845bd3530a476164a3106619bc51b3bc4"
+    },
+    "covost_54": {
+      "sample": "covost_54",
+      "transcript": "Finally, the Beatles began playing at the Jac on occasions.",
+      "german_translation": "Zum Schluss begannen die Beatles manchmal im Jac zu spielen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19518910.mp3",
+      "wav_sha256": "06ec92d9646f7f3949463411566a99b58cef7b6b1397cb2e485bb67c167791ce"
+    },
+    "covost_55": {
+      "sample": "covost_55",
+      "transcript": "\"\"\"This desert was once a sea,\"\" he said.\"",
+      "german_translation": "\u201eDiese W\u00fcste war einst ein Meer\u201c, sagte er.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_660756.mp3",
+      "wav_sha256": "f14c739ae574fdc1f3bc0110fc1a710c885b66a18f10d2ff5b48813d28a048e1"
+    },
+    "covost_56": {
+      "sample": "covost_56",
+      "transcript": "\"I can reassure you, that we won't retreat until the oil until the peace is secured.\"",
+      "german_translation": "Ich kann Sie beruhigen, dass wir erst den R\u00fcckzug antreten, wenn das \u00d6l gesichert ist.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17556043.mp3",
+      "wav_sha256": "e80f231802ff7a68ebe278bb3cf2badc29a624442c8d38943d93bbd96cd72c5c"
+    },
+    "covost_57": {
+      "sample": "covost_57",
+      "transcript": "And the big Persian knew of his existence before he did of hers.",
+      "german_translation": "Und der gro\u00dfe Perser wusste von seiner Existenz, bevor er von ihrer Existenz wusste.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18352349.mp3",
+      "wav_sha256": "2c0a3c3895ffa699ea8ebc1ff929577f3be3b37a284c4f391fd5d5ac1384530e"
+    },
+    "covost_58": {
+      "sample": "covost_58",
+      "transcript": "But after Musial injured his pitching arm, his career was in serious jeopardy.",
+      "german_translation": "Aber nachdem Musial seinen Wurfarm verletzte, war seine Karriere ernsthaft gef\u00e4hrdet.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19966423.mp3",
+      "wav_sha256": "6aa562dbe00367ff6ac28527a600dcfc8fe6bede9f02f1c6ec38813dc8f6ee14"
+    },
+    "covost_59": {
+      "sample": "covost_59",
+      "transcript": "\"I can reassure you, that we won't retreat until the peace is secured.\"",
+      "german_translation": "Ich kann Sie beruhigen, dass wir erst den R\u00fcckzug antreten, wenn der Frieden gesichert ist.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18084611.mp3",
+      "wav_sha256": "8d19e076d0c3759e0a781c9e6752f211f19076f8485d04e9aa687ed668051b68"
+    },
+    "covost_60": {
+      "sample": "covost_60",
+      "transcript": "\"He jumped up and turned quickly to face the imagined terror screaming \"\"Get back!\"\"\"",
+      "german_translation": "Er sprang auf und drehte sich schnell, um dem vorgestellten Terror ins Auge zu sehen und schrie: \u201eGeh zur\u00fcck!\u201c",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18136544.mp3",
+      "wav_sha256": "5cf32d444bdead1791dec33b974928229bc5c9e8c1ffcfa5c10b7f247d839b49"
+    },
+    "covost_61": {
+      "sample": "covost_61",
+      "transcript": "He is reserved and serious, which is a further mark of respectability.",
+      "german_translation": "Er ist zur\u00fcckhaltend und seri\u00f6s, was ein weiteres Zeichen von Seri\u00f6sit\u00e4t ist.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18639792.mp3",
+      "wav_sha256": "dfff80539faf8bb2413cde564c41db5830130b2151e0b1760bb4d6930e5ceef3"
+    },
+    "covost_62": {
+      "sample": "covost_62",
+      "transcript": "It is a member of the plastocyanin family of copper-binding proteins.",
+      "german_translation": "Es ist ein Mitglied der Plastocyanin-Familie der Kupferbindungsproteine.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19627437.mp3",
+      "wav_sha256": "7d0d1760532df84a935f8ce64652ddcf01f40d40b95a1ec99bc404ae57c0f2ec"
+    },
+    "covost_63": {
+      "sample": "covost_63",
+      "transcript": "Good playgrounds have much more to offer than swings and slides.",
+      "german_translation": "Gute Spielpl\u00e4tze haben viel mehr zu bieten als nur Schaukeln und Rutschen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_6237759.mp3",
+      "wav_sha256": "cd922bb0a1478a6a6bcb590d99c2b12467eff0b4e0121cd7cbc093c24c72be2a"
+    },
+    "covost_64": {
+      "sample": "covost_64",
+      "transcript": "The massacre site was later visited by the Interior Minister, Mostefa Bensamour.",
+      "german_translation": "Der Ort des Massakers wurde sp\u00e4ter vom Innenminister Mostefa Bensamour besucht.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19737934.mp3",
+      "wav_sha256": "3f2d6901aa17d2c538f6a06c25bb399bf491fd8a3936abb93518bb5d84384b31"
+    },
+    "covost_65": {
+      "sample": "covost_65",
+      "transcript": "He kept driving at full speed, totally unfazed by the flap, flap, flap of the burst tyre.",
+      "german_translation": "Er fuhr weiterhin mit voller Geschwindigkeit, total unbeirrt von dem Klapp, Klapp, Klapp des zerplatzten Reifens.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17365657.mp3",
+      "wav_sha256": "bb4c79f0d4956de25b02c60fa4c39e3be101d946a4e43f9ca781e585d7678ed8"
+    },
+    "covost_66": {
+      "sample": "covost_66",
+      "transcript": "I accuse this man of being a faker!",
+      "german_translation": "Ich bezichtige diesen Mann, ein F\u00e4lscher zu sein!",
+      "dataset": "covost",
+      "source_id": "common_voice_en_125709.mp3",
+      "wav_sha256": "6e53b969ee8ebd64757a1d029af0f94064e1f7f4de92aedbff4fb06cfb920782"
+    },
+    "covost_67": {
+      "sample": "covost_67",
+      "transcript": "There was a loud shriek from a woman standing behind us.",
+      "german_translation": "Es gab einen lauten Schrei von einer hinter uns stehenden Frau.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_666797.mp3",
+      "wav_sha256": "af198204c008b93d94aec3f7cf74b2bb7348f98209c47a9cd6dfeb9661666f7c"
+    },
+    "covost_68": {
+      "sample": "covost_68",
+      "transcript": "\"You might hear \"\"font families\"\" more than \"\"typefaces\"\", even though they could mean the same thing.\"",
+      "german_translation": "Vielleicht h\u00f6rt man \u201eSchriftfamilien\u201c mehr als \u201eSchriften\u201c, auch wenn sie dasselbe bedeuten k\u00f6nnten.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17915682.mp3",
+      "wav_sha256": "812c69ed692a1a68616cd03e1eaa472b540cedba75b21a0873a626ec088c71a0"
+    },
+    "covost_69": {
+      "sample": "covost_69",
+      "transcript": "A man with a white beard is writing in a book while two women look on",
+      "german_translation": "Ein Mann mit wei\u00dfem Bart schreibt in einem Buch, w\u00e4hrend zwei Frauen darauf schauen",
+      "dataset": "covost",
+      "source_id": "common_voice_en_38499.mp3",
+      "wav_sha256": "075b887350b1f5b44b6d0fc9b238b935c37a844ff4db9c630b0a461051d62cb8"
+    },
+    "covost_70": {
+      "sample": "covost_70",
+      "transcript": "Further, there is no mention of the comet in Chinese literature of the time.",
+      "german_translation": "Der Komet wird in der chinesischen Literatur der Zeit nicht weiter erw\u00e4hnt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19594622.mp3",
+      "wav_sha256": "c5702d4ee529d4ca3637d9b426129940a5f5fd7531bbd537cb8efb56ee21b554"
+    },
+    "covost_71": {
+      "sample": "covost_71",
+      "transcript": "Norfolk was the son of the poet Henry Howard, Earl of Surrey.",
+      "german_translation": "Der Sohn des Dichters Henry Howard, Earl of Surrey war Norfolk.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19690862.mp3",
+      "wav_sha256": "e1abcbc9ec14abe08b894664fddfbc71fdf00a08c011aab26c118c2a72d667ba"
+    },
+    "covost_72": {
+      "sample": "covost_72",
+      "transcript": "It is found in the Indian subcontinent, China, and Southeast Asia.",
+      "german_translation": "Es ist in Vorderindien, China und S\u00fcdostasien zu finden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18989065.mp3",
+      "wav_sha256": "470b153c74c619c2df1c13f53c4429be012b25638e1eed5341919f8d653b2eae"
+    },
+    "covost_73": {
+      "sample": "covost_73",
+      "transcript": "\"\"\"Getting to play someone as unrestricted as a vampire is a thrill,\"\" she says.\"",
+      "german_translation": "\u201eJemanden so unbehindert wie einen Vampir zum Spielen zu bringen ist ein Nervenkitzel\u201c, sagt sie.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19822582.mp3",
+      "wav_sha256": "b28986f05419dff0a57ef4c7789f3306ac3e1b29c54232b6ab516cd0ab00e31f"
+    },
+    "covost_74": {
+      "sample": "covost_74",
+      "transcript": "A man holding a newborn baby in a blue, pink, and white blanket.",
+      "german_translation": "Ein Mann, der in einer blauen, rosafarbenen und wei\u00dfen Decke ein neugeborenes Baby h\u00e4lt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_567708.mp3",
+      "wav_sha256": "b0605c78de3b624c5a5206c30f456c68748af34015466a72514f2e25d8ebb369"
+    },
+    "covost_75": {
+      "sample": "covost_75",
+      "transcript": "An huge hole had been made by the impact of the projectile.",
+      "german_translation": "Ein gewaltiges Loch war durch die Wucht des Projektils entstanden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_42504.mp3",
+      "wav_sha256": "653444680614f7a1ed5e8a8ffedd23295e34c594c1a224e82f60cc3e65ce5acb"
+    },
+    "covost_76": {
+      "sample": "covost_76",
+      "transcript": "This swallow is twittering without Internet connection and has a swarm of followers.",
+      "german_translation": "Diese Schwalbe twittert ohne Internetverbindung und hat einen Schwarm Follower.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17990756.mp3",
+      "wav_sha256": "0910b888f994675b00230892a30c112d121da81f3c4e8667bff81c0357b9e119"
+    },
+    "covost_77": {
+      "sample": "covost_77",
+      "transcript": "He was a member of the World Economic Forum in Davos.",
+      "german_translation": "Er war Mitglied des Weltwirtschaftsforums in Davos.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18884705.mp3",
+      "wav_sha256": "b1ae4d96dbe1319da4a699168b3b0497339846fa4df67e64cc4d9f180adde944"
+    },
+    "covost_78": {
+      "sample": "covost_78",
+      "transcript": "What would you say is the difference between a language and a dialect?",
+      "german_translation": "Was w\u00fcrden Sie sagen, ist der Unterschied zwischen einer Sprache und einem Dialekt?",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17283104.mp3",
+      "wav_sha256": "f13bf83c0592b995d50426b0bb01f81188bb0a84ced899a7155ad0bb2d81bf27"
+    },
+    "covost_79": {
+      "sample": "covost_79",
+      "transcript": "I would have won the Junior Olympics if not for those medaling kids.",
+      "german_translation": "Ich h\u00e4tte die Olympischen Spiele der Junioren gewonnen, wenn diese Medaillen-Kinder nicht gewesen w\u00e4ren.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_567974.mp3",
+      "wav_sha256": "814f007b823f408b6fd55568ffee3a41b45c48b8f413bf71586fc42d1eef7a16"
+    },
+    "covost_80": {
+      "sample": "covost_80",
+      "transcript": "Due to the expense of production, it is not being used for this purpose.",
+      "german_translation": "Wegen der Produktionskosten wird es nicht f\u00fcr diesen Zweck verwendet.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19641863.mp3",
+      "wav_sha256": "7c4bdcdfbd51a331c6f86e3fa91fb6442bc89956c5d3ecb1ae14f4021233aa12"
+    },
+    "covost_81": {
+      "sample": "covost_81",
+      "transcript": "\"Philip then tells his parents that he was suspended for \"\"singing\"\" the National Anthem.\"",
+      "german_translation": "Philip erz\u00e4hlt seinen Eltern dann, dass er suspendiert wurde, f\u00fcr das \u201eSingen\u201c der Nationalhymne.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19610056.mp3",
+      "wav_sha256": "6fd71f6c37c85874c0a540eb0ef66665ad6fc2cb24854de9381382b8995e65bd"
+    },
+    "covost_82": {
+      "sample": "covost_82",
+      "transcript": "\"The sea has lived on in this shell, because that's its destiny.\"",
+      "german_translation": "Das Meer hat in dieser Muschel weiter gelebt, weil es sein Schicksal ist.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_673134.mp3",
+      "wav_sha256": "264b73b5543b1cac3e37cdebe0a1a46f8358c9965361864690198dd31c4b0263"
+    },
+    "covost_83": {
+      "sample": "covost_83",
+      "transcript": "Mostly just the hearts of those who are trying to realize their destinies.",
+      "german_translation": "Meistens nur die Herzen von denen, die versuchen, ihr Schicksal zu realisieren.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_71190.mp3",
+      "wav_sha256": "37796ce257865f2a74a86498961348c58b051a11a5287fd622146d63ce3463d4"
+    },
+    "covost_84": {
+      "sample": "covost_84",
+      "transcript": "But instead of being saddened, he was happy.",
+      "german_translation": "Aber er war gl\u00fccklich, anstatt traurig zu sein.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_479944.mp3",
+      "wav_sha256": "6ecc1a434f215fd6013ebd44d124d9512e01824513b0f690c3e697bb711b7677"
+    },
+    "covost_85": {
+      "sample": "covost_85",
+      "transcript": "He was arrested within days, placed on trial and found guilty.",
+      "german_translation": "Er wurde innerhalb von Tagen verhaftet, vor Gericht gestellt und f\u00fcr schuldig befunden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18907918.mp3",
+      "wav_sha256": "33cff50fbd0ae0bce9ad407658d1bf31e6763afe7a95d2a83ca20ce212721971"
+    },
+    "covost_86": {
+      "sample": "covost_86",
+      "transcript": "\"It was later revealed that the letter was a prank concocted by \"\"The eXile\"\".\"",
+      "german_translation": "Es wurde sp\u00e4ter enth\u00fcllt, dass der Brief ein Streich war, der von \u201eThe eXile\u201c ausgeheckt wurde.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19617198.mp3",
+      "wav_sha256": "8e060666b18f295d90db61e14ec45bce318386330662663da0c2c16971a3056f"
+    },
+    "covost_87": {
+      "sample": "covost_87",
+      "transcript": "If you know your heart well, it will never be able to do that to you.",
+      "german_translation": "Wenn du dein Herz gut kennst, wird es dir das nie antun k\u00f6nnen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_608320.mp3",
+      "wav_sha256": "902b75310c16da363b668004c91dd642ff12d2eb5151ed139a547edd414dc82c"
+    },
+    "covost_88": {
+      "sample": "covost_88",
+      "transcript": "\"Although everything should be under the state's control, there is a lot of violence in prisons.\"",
+      "german_translation": "Obwohl alles unter der Staatskontrolle sein sollte, gibt es in den Gef\u00e4ngnissen viel Gewalt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17384575.mp3",
+      "wav_sha256": "fcc1e8a723ab8ed152940073fe4a7114aa03d487fd36a8559ec11dd152d3359e"
+    },
+    "covost_89": {
+      "sample": "covost_89",
+      "transcript": "\"The southern part of the island is a bird lover's paradise.\"",
+      "german_translation": "Der S\u00fcdteil der Insel ist ein Paradies f\u00fcr Vogelliebhaber.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19994829.mp3",
+      "wav_sha256": "5527ad63f4da29c84349c33919cde95a7797de07d6d4ee2595cd12858269b817"
+    },
+    "covost_90": {
+      "sample": "covost_90",
+      "transcript": "It was my fear of failure that first kept me from attempting the Master Work.",
+      "german_translation": "Es war meine Versagensangst, die mich davon abhielt, das Meisterwerk zu wagen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_568491.mp3",
+      "wav_sha256": "5b57019f326b2f8fc96a3f241f5b3fef8585be6d0560c811c18d892769514008"
+    },
+    "covost_91": {
+      "sample": "covost_91",
+      "transcript": "While a simple cards made by her sold only for five cents.",
+      "german_translation": "W\u00e4hrend eine einfache von ihr gefertigte Karte f\u00fcr nur f\u00fcnf Cent verkauft wurde.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19601218.mp3",
+      "wav_sha256": "9e921a46f09abfbfbd167621e56f9a45ca1e258baf03dc4b6e6b3840fa10de96"
+    },
+    "covost_92": {
+      "sample": "covost_92",
+      "transcript": "You cannot eat the cake and have it To.",
+      "german_translation": "Du kannst den Kuchen nicht essen und ihn haben.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17798535.mp3",
+      "wav_sha256": "41437c9aa2bc029ece51d92ed2216d4226368ba4547bcd38c1830db3c1ccc264"
+    },
+    "covost_93": {
+      "sample": "covost_93",
+      "transcript": "In times of despair, look out for the helpers and you will find hope.",
+      "german_translation": "In Zeiten der Verzweiflung, halten Sie Ausschau nach den Helfern und Sie werden Hoffnung finden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18607767.mp3",
+      "wav_sha256": "bc48c9cda5383a69ef6bc87a0a30aaf22bc6755c25ad982362c299d8c9ea6a04"
+    },
+    "covost_94": {
+      "sample": "covost_94",
+      "transcript": "The club is the first non-government owned professional basketball club in China.",
+      "german_translation": "Der Verein ist der erste Profi-Basketballverein in China, der nicht im Besitz der Regierung ist.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19956819.mp3",
+      "wav_sha256": "dc1dd1899d19a0c1f43eb209fd5bb87820b73fea3b29586eabb21b95521d6e6d"
+    },
+    "covost_95": {
+      "sample": "covost_95",
+      "transcript": "He held a large number of business appointments.",
+      "german_translation": "Er hatte eine Vielzahl an Gesch\u00e4ftsterminen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19677136.mp3",
+      "wav_sha256": "d22c7dd0beb7be0cb0aa91bfd3607bab07a8bc17f6c8f2bb8e9c893a6fb47f1b"
+    },
+    "covost_96": {
+      "sample": "covost_96",
+      "transcript": "The girl dropped the container, and the water spilled.",
+      "german_translation": "Das M\u00e4dchen lie\u00df den Beh\u00e4lter fallen, und das Wasser lief aus.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_522004.mp3",
+      "wav_sha256": "718f3a954ad160f901a6b58bf2086cc627346c0a93b7831fd2bc3a3f19fd782e"
+    },
+    "covost_97": {
+      "sample": "covost_97",
+      "transcript": "\"For better physical understanding, let's first recap where the pivot point is.\"",
+      "german_translation": "Zum besseren physischen Verst\u00e4ndnis fassen wir zuerst einmal zusammen, wo der Schwerpunkt ist.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17287930.mp3",
+      "wav_sha256": "4c4e888eea413837395f2b34d5557acf3d5c532000b829d1ecfdd44624b036f0"
+    },
+    "covost_98": {
+      "sample": "covost_98",
+      "transcript": "He and his family went up north to the Arctic Circle to meet Santa Claus in Finland.",
+      "german_translation": "Er und seine Familie gingen in Richtung Norden zum n\u00f6rdlichen Polarkreis, um in Finnland den Weihnachtsmann zu treffen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_103112.mp3",
+      "wav_sha256": "8eeb691e0c024256c3944a33453f3c3ed7bf563c660c167e29ded45293b16e1e"
+    },
+    "covost_99": {
+      "sample": "covost_99",
+      "transcript": "The empty flask stood on the tin tray.",
+      "german_translation": "Die leere Flasche stand auf dem Blechtablett.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_637782.mp3",
+      "wav_sha256": "f46c1666f0315ef7ca08d253a7c3720d041c2212fbd39b75389602c50f1d22b8"
+    },
+    "covost_100": {
+      "sample": "covost_100",
+      "transcript": "\"The launch was flawless; all systems were \"\"go\"\", except for Doctor Wang's experiment.\"",
+      "german_translation": "Der Start war perfekt; alle Systeme waren \u201eGo\u201c, au\u00dfer Doktor Wangs Experiment.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19306956.mp3",
+      "wav_sha256": "cb1471d579a18f8cf5b5da53f75ae3405c2738d023b30808a05751d97baa20b1"
+    },
+    "covost_101": {
+      "sample": "covost_101",
+      "transcript": "The author is a blogger and social media phenomenon.",
+      "german_translation": "Der Autor ist ein Blogger und Social-Media-Ph\u00e4nomen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18423240.mp3",
+      "wav_sha256": "a81ac554ead4e15dee3f939210f461d673eb3f762eec246ae5008ecd22bea66d"
+    },
+    "covost_102": {
+      "sample": "covost_102",
+      "transcript": "Real schools, secondary schools giving a general practical education.",
+      "german_translation": "Echte Schulen, Sekundarschulen mit einer allgemeinbildenden praktischen Ausbildung.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17492946.mp3",
+      "wav_sha256": "793899fde182b72107c1653fe303427fb779350d085976c315c39a7450224d4a"
+    },
+    "covost_103": {
+      "sample": "covost_103",
+      "transcript": "The closet door stuck a little as he pulled it open revealing a bare wooden floor covered on one side by a stack of old shoes boxes.",
+      "german_translation": "Die Schrankt\u00fcr klemmte etwas, als er sie \u00f6ffnete und einen kahlen Holzboden zum Vorschein brachte, der mit einem Stapel alter Schuhkartons auf einer Seite bedeckt war.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18192481.mp3",
+      "wav_sha256": "20a03b941d8147a5ba6b5818efbbadd8ceb055f891c5424bd542e221ac1dfbcc"
+    },
+    "covost_104": {
+      "sample": "covost_104",
+      "transcript": "\"For centuries after her death, Welshmen cried-out \"\"Revenge for Gwenllian\"\" when engaging in battle.\"",
+      "german_translation": "Waliser schrien jahrhundertelang nach ihrem Tod in der Schlacht \u201eRache f\u00fcr Gwenllian\u201c.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19649328.mp3",
+      "wav_sha256": "67b68c7db0c44d6380eb81e31219df1e86f0ab873154a71f82b2626df6ccdbfb"
+    },
+    "covost_105": {
+      "sample": "covost_105",
+      "transcript": "Words are, in my not-so-humble opinion, our most inexhaustible source of magic.",
+      "german_translation": "Meiner nicht so bescheidenen Meinung nach sin Worte unsere unersch\u00f6pflichste Quelle der Magie.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17366960.mp3",
+      "wav_sha256": "8402f60c11c765d1f70f7a29ecadd3f30e3e10525501e4d06a52293aeae4d361"
+    },
+    "covost_106": {
+      "sample": "covost_106",
+      "transcript": "It is also used to emulate sounds generated by obsolete electronic equipment.",
+      "german_translation": "Es wird zudem verwendet, um Kl\u00e4nge nachzuahmen, die von veralteten Elektronikger\u00e4ten erzeugt werden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19652891.mp3",
+      "wav_sha256": "6819642e91beb2e1d7a553374d4cbd40ceb5918fda62815b67bebcf78d4e5551"
+    },
+    "covost_107": {
+      "sample": "covost_107",
+      "transcript": "\"You're just the one I wanted to see.\"",
+      "german_translation": "Du bist genau der, den ich sehen wollte.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_509774.mp3",
+      "wav_sha256": "dce3d096fcc224b91295c4e6c44bea24e3897b765f10a796fe0beaa5f08b9fe7"
+    },
+    "covost_108": {
+      "sample": "covost_108",
+      "transcript": "The boy wanted to believe that his friend had simply become separated from him by accident.",
+      "german_translation": "Der Junge wollte glauben, dass sein Freund einfach versehentlich von ihm getrennt wurde.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_696182.mp3",
+      "wav_sha256": "9ea2426e38ccaeae397bb743b8bc7457e1be33cf07400a7f415065693bec9129"
+    },
+    "covost_109": {
+      "sample": "covost_109",
+      "transcript": "Have you ever heard the national anthem of South Korea?",
+      "german_translation": "Haben Sie je die Nationalhymne von S\u00fcdkorea geh\u00f6rt?",
+      "dataset": "covost",
+      "source_id": "common_voice_en_672564.mp3",
+      "wav_sha256": "d77577c144327dce0d22e89b353d1ab713af896fbbf91becb9646be1a7881347"
+    },
+    "covost_110": {
+      "sample": "covost_110",
+      "transcript": "So I would be the next to go.",
+      "german_translation": "Also w\u00e4re ich der N\u00e4chste, der geht.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18579362.mp3",
+      "wav_sha256": "ad2e78102a968a020b50f60faeb75122bb75e724984c6a5ad166a94b1da13f23"
+    },
+    "covost_111": {
+      "sample": "covost_111",
+      "transcript": "The Servant sends Leonardo away, and the guests begin arriving for the wedding.",
+      "german_translation": "Der Diener schickt Leonardo weg, und die G\u00e4ste trafen bei der Hochzeit ein.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18933160.mp3",
+      "wav_sha256": "271b5cd4c6c69d54d1a20399b08ff25868a081506cb1ab0c7acd85c976c2bf7a"
+    },
+    "covost_112": {
+      "sample": "covost_112",
+      "transcript": "When I returned to the common, the sun was setting.",
+      "german_translation": "Als ich zum gemeinen Volk zur\u00fcckkam, ging die Sonne unter.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_581056.mp3",
+      "wav_sha256": "52f3191641851c0e9ccd9f3b1086a443ce6245a1ae4217264a52d5daa797ddf0"
+    },
+    "covost_113": {
+      "sample": "covost_113",
+      "transcript": "A child with a helmet on his head rides a bike.",
+      "german_translation": "Ein Kind mit einem Helm auf dem Kopf f\u00e4hrt ein Fahrrad.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_49865.mp3",
+      "wav_sha256": "4c2e7415b4fd8c3650b50f451174435922bb265c26ab4498de2b27b03fe79274"
+    },
+    "covost_114": {
+      "sample": "covost_114",
+      "transcript": "I locked eyes with a fish in the tank.",
+      "german_translation": "Ich bannte einen Fisch im Becken mit meinem Blick.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_75152.mp3",
+      "wav_sha256": "88807cd3fae81f87d42db78b6438014fe3ca2f5d2d294d8207a1edcbfe721b28"
+    },
+    "covost_115": {
+      "sample": "covost_115",
+      "transcript": "It must have fallen while I was sitting over there.",
+      "german_translation": "Es muss gefallen sein, w\u00e4hrend ich da dr\u00fcben gesessen habe.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_598493.mp3",
+      "wav_sha256": "426ac866f1d6b0ba0bafcc9ac8954f70c7420dca7174ed419f6971c08e566549"
+    },
+    "covost_116": {
+      "sample": "covost_116",
+      "transcript": "\"In nineteen-sixty-nine the first man set foot on the moon's surface.\"",
+      "german_translation": "1969 bestieg der erste Mann die Mondoberfl\u00e4che.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18198686.mp3",
+      "wav_sha256": "699ee1d031965fba42918ae31d46a5dc4babc3f0c4d3569dc3a26ffb0bb80159"
+    },
+    "covost_117": {
+      "sample": "covost_117",
+      "transcript": "A friend to everybody is a friend to nobody.",
+      "german_translation": "Ein Freund f\u00fcr jeden ist ein Freund f\u00fcr niemanden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_1100186.mp3",
+      "wav_sha256": "95b5509dc6e377136a445d8838895885450cef01f366b79e36b521dde2273d17"
+    },
+    "covost_118": {
+      "sample": "covost_118",
+      "transcript": "A realisation hits and he exclaims, I see!",
+      "german_translation": "Eine Erkenntnis trifft zu und er ruft, ich verstehe!",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19647962.mp3",
+      "wav_sha256": "0b2633986284aadcfc2e957db06c9f42df8746ce59390df064f10a8987dc0fec"
+    },
+    "covost_119": {
+      "sample": "covost_119",
+      "transcript": "\"Experts of geology agree: Yesterday's tsunami was just a herald of the imminent apocalypse.\"",
+      "german_translation": "Experten der Geologie sind sich einig: Der Tsunami von gestern war nur ein Vorbote der bevorstehenden Apokalypse.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_454129.mp3",
+      "wav_sha256": "ab8bcb3bb8cf4867bbfd1250665380f09a82149a3ca23327351110310d1636d1"
+    },
+    "covost_120": {
+      "sample": "covost_120",
+      "transcript": "A man stands with on foot elevated onto a step in front of a small fire.",
+      "german_translation": "Ein Mann steht mit den hochgelagerten F\u00fc\u00dfen auf einer Treppe vor einem kleinen Feuer.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_532861.mp3",
+      "wav_sha256": "e0f3a05bcdec8abd2747c0a82ca1c50ecca78ab70d2c3d29c12fa2d3b2ddbd9f"
+    },
+    "covost_121": {
+      "sample": "covost_121",
+      "transcript": "To do that successfully, I must have no fear of failure.",
+      "german_translation": "Ich darf keine Angst vor Versagen haben, um dies erfolgreich zu tun.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_602296.mp3",
+      "wav_sha256": "08422ae2eae8b869141de44b5d1914420d9d112e3c2cf9c66f64996d63deba5e"
+    },
+    "covost_122": {
+      "sample": "covost_122",
+      "transcript": "\"System B, however, does not depend explicitly on \"\"t\"\" so it is time-invariant.\"",
+      "german_translation": "System B beruht allerdings nicht explizit auf \u201et\u201c, so dass es zeitinvariant ist.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19766327.mp3",
+      "wav_sha256": "e804bcb78ebd2817c3fbb3fd1755e7f9f3f2620fda8aba5e99f03b7d3c3fdc9c"
+    },
+    "covost_123": {
+      "sample": "covost_123",
+      "transcript": "\"Beachley narrates the Seven Network factual series \"\"Beach Cops\"\".\"",
+      "german_translation": "Beachley erz\u00e4hlt die reale Serie von Seven Network \u201eBeach Cops\u201c.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19041621.mp3",
+      "wav_sha256": "2a19ab61ca34614abf0028818f4715bb7dbbc55037aedb802083905a5d6adba7"
+    },
+    "covost_124": {
+      "sample": "covost_124",
+      "transcript": "They looked for the fallen mass, but found nothing.",
+      "german_translation": "Sie suchten die gefallene Masse, fanden aber nichts.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_185022.mp3",
+      "wav_sha256": "20cfdb377cce5e7a047dd81eb2fdd8cb1dc6e823438e22435f861265f0d3714e"
+    },
+    "covost_125": {
+      "sample": "covost_125",
+      "transcript": "Ibrahim Caramel brought his yellow eye rakishly into play.",
+      "german_translation": "Ibrahim Caramel brachte sein gelbes Auge flott ins Spiel.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19598617.mp3",
+      "wav_sha256": "bdf383bee1d348621365c47e721177c9c12cf5b27b4db9b17addec174f7111f4"
+    },
+    "covost_126": {
+      "sample": "covost_126",
+      "transcript": "\"A part of me is also trying to come to terms with the fact that I won't be able to travel as much anymore.\"",
+      "german_translation": "Ein Teil von mir versucht auch sich damit zu arrangieren, dass ich nicht mehr so viel verreisen kann.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_32932.mp3",
+      "wav_sha256": "853cda6f7b498987ed8e49b5555012390d1bc3c75da9e9f010b568c17d62b67b"
+    },
+    "covost_127": {
+      "sample": "covost_127",
+      "transcript": "Can you imagine something more beautiful than a plastic bag swooping and floating in a breeze?",
+      "german_translation": "K\u00f6nnen Sie sich etwas Sch\u00f6neres vorstellen, als eine Plastikt\u00fcte, die in einer Brise schwimmt und schwebt?",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17281812.mp3",
+      "wav_sha256": "c1cf3d02b26b56622e67adac934deccc956013ef70904124a176814f1cb19c99"
+    },
+    "covost_128": {
+      "sample": "covost_128",
+      "transcript": "Seoul has two main airports: the Incheon International Airport as well as Gimpo International Airport.",
+      "german_translation": "Seoul hat zwei wichtige Flugh\u00e4fen: den internationalen Flughafen Incheon und den internationalen Flughafen Gimpo.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_264213.mp3",
+      "wav_sha256": "1c070d033e8ebbda9d86722ca69bb7fc1d1b97b63bd1f5527a55c1c9cf479052"
+    },
+    "covost_129": {
+      "sample": "covost_129",
+      "transcript": "I thought you were going to teach me some of the things you know.",
+      "german_translation": "Ich dachte, du bringst mir einige Dinge bei, die du kennst.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_520217.mp3",
+      "wav_sha256": "0a622a738a08027a07e2e39649a7eb063d650bbf5430235c28a82881875ddf4d"
+    },
+    "covost_130": {
+      "sample": "covost_130",
+      "transcript": "A group of people, one of them with a guitar, were sitting by the campfire and singing songs.",
+      "german_translation": "Eine Personengruppe, einer von ihnen mit einer Gitarre, sa\u00df am Lagerfeuer und sang Songs.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_1272597.mp3",
+      "wav_sha256": "88c4d7a74901fede34da7d316b964c12ff9c08b4b89446d1727a50f19e2f2dcd"
+    },
+    "covost_131": {
+      "sample": "covost_131",
+      "transcript": "\"She looks as though she's going to come to.\"",
+      "german_translation": "Sie sieht aus, als ob sie kommen w\u00fcrde.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_639329.mp3",
+      "wav_sha256": "fd84fdf0c95aa350731fea58c624b33cb7b3c130e4ae87f62d3d3646a2164b17"
+    },
+    "covost_132": {
+      "sample": "covost_132",
+      "transcript": "He earned extra money by renting a room in his house to a lodger",
+      "german_translation": "Er verdiente zus\u00e4tzliches Geld, durch die Vermietung eines Zimmers in seinem Haus an einen Untermieter",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18338596.mp3",
+      "wav_sha256": "715d54fc8504c9571459a23974cd96e97266f8468d19d0627c1cef15a9e0f95e"
+    },
+    "covost_133": {
+      "sample": "covost_133",
+      "transcript": "As soon as he saw me among the crowd, he called to me to come down.",
+      "german_translation": "Sobald er mich in der Menge sah, rief er mich, dass ich herunterkomme.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_605983.mp3",
+      "wav_sha256": "00913030639af306523ad525be8a470cf878ebd678c234ebdb8eac1f2351571b"
+    },
+    "covost_134": {
+      "sample": "covost_134",
+      "transcript": "In this period, three family members left the group.",
+      "german_translation": "Drei Familienmitglieder verlie\u00dfen in dieser Zeit die Gruppe.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18942073.mp3",
+      "wav_sha256": "76fb8bf59a350f2c29570242de54d8fb8912850ae6da33cf1cb41834c8848c8b"
+    },
+    "covost_135": {
+      "sample": "covost_135",
+      "transcript": "To calibrate the motion capture system, please do a T-pose.",
+      "german_translation": "Zur Kalibrierung des Bewegungserfassungssystems, machen Sie bitte eine T-Pose.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18034200.mp3",
+      "wav_sha256": "7426dc61346888a353b03681dc9545f6ebd350b585883f36d2a326534ed8384e"
+    },
+    "covost_136": {
+      "sample": "covost_136",
+      "transcript": "What is the height, length and width of the container?",
+      "german_translation": "Wie ist die H\u00f6he, L\u00e4nge und Breite des Beh\u00e4lters?",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18253912.mp3",
+      "wav_sha256": "cb8d4ca44ebe2a269676114bde383e516fd5d72f7b60b67f581c478c421ae96a"
+    },
+    "covost_137": {
+      "sample": "covost_137",
+      "transcript": "A short, distinct, and pointed style the opposite of legato.",
+      "german_translation": "Ein kurzer, deutlicher und spitzer Stil im Gegensatz zu Legato.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17282354.mp3",
+      "wav_sha256": "2c771576b7831e313a1b17f783303c33b79437cdf344e6abf15a31f99fd10f82"
+    },
+    "covost_138": {
+      "sample": "covost_138",
+      "transcript": "This forced many of the residents to flee the city.",
+      "german_translation": "Dies zwang viele der Bewohner, aus der Stadt zu fl\u00fcchten.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19768698.mp3",
+      "wav_sha256": "bb8234c5c5f1148cbf34bed2e251474673e540c9712f4254227b0d453ac530a7"
+    },
+    "covost_139": {
+      "sample": "covost_139",
+      "transcript": "There were lights in the upper windows of the houses when the people went to bed.",
+      "german_translation": "Als die Leute ins Bett gingen, gab es Lichter in den oberen Fenstern der H\u00e4user.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_679994.mp3",
+      "wav_sha256": "d13dfa72ad7efc6a435554ac535d3515ef6ad495e11cad018ceeedb49e24e53c"
+    },
+    "covost_140": {
+      "sample": "covost_140",
+      "transcript": "Might others within your organisation have some inkling as to the their desires?",
+      "german_translation": "K\u00f6nnten andere in Ihrer Organisation etwas Ahnung von ihren W\u00fcnschen haben?",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17394114.mp3",
+      "wav_sha256": "fae01f8f1de63ac1170144d6f5a9ec3ebe08573103cd422eb4eade23ac0de9c9"
+    },
+    "covost_141": {
+      "sample": "covost_141",
+      "transcript": "The builder placed the brick onto the plank of wood, so it would bend into shape.",
+      "german_translation": "Der Bauarbeiter legte den Ziegel auf das Holzbrett, so dass er sich zurechtbiegen w\u00fcrde.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18099382.mp3",
+      "wav_sha256": "5984fddd6f1290c39f2f6d786c5fb8aacca38129128ea8a9a152f206eed6f9c8"
+    },
+    "covost_142": {
+      "sample": "covost_142",
+      "transcript": "I could not judge for her actions, but I believe that she is right.",
+      "german_translation": "Ich konnte ihre Taten nicht verurteilen, aber ich glaube, dass sie recht hat.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17250737.mp3",
+      "wav_sha256": "973f4b99debd6263635e24efc221f74f774d178b2e09c990437059f8cbe91c44"
+    },
+    "covost_143": {
+      "sample": "covost_143",
+      "transcript": "\"Its motto, on the nameplate below the title, is One of America's Great Newspapers.\"",
+      "german_translation": "Sein Motto, auf dem Typenschild unter dem Titel, lautet Eine der gro\u00dfen Zeitungen Amerikas.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19794969.mp3",
+      "wav_sha256": "4c267692c7a935c9167fd16aa1666a3642f33c965edad4211052f982ff00c9b8"
+    },
+    "covost_144": {
+      "sample": "covost_144",
+      "transcript": "He heard a muffled grating sound and saw the black mark jerk forward an inch or so.",
+      "german_translation": "Er h\u00f6rte ein dumpfes quietschendes Ger\u00e4usch und sah die schwarze Markierung etwa zwei Zentimeter nach vorne r\u00fccken.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_196933.mp3",
+      "wav_sha256": "80c3f1d97a57bca387555f20fe063afaf209d24d07c8780b5a78179d594034ea"
+    },
+    "covost_145": {
+      "sample": "covost_145",
+      "transcript": "For at that time, it had not occurred to him that it might be hollow.",
+      "german_translation": "Damals war es ihm nicht in den Sinn gekommen, dass es hohl sein k\u00f6nnte.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_572266.mp3",
+      "wav_sha256": "7e37b23749b5a7e80dba3559cc93f5b9ea66620002fbd8f0fd7227261809d5ef"
+    },
+    "covost_146": {
+      "sample": "covost_146",
+      "transcript": "Operation of the trunk line continued on wooden trestles.",
+      "german_translation": "Der Betrieb der Hauptleitung wurde auf Holzgestellen fortgesetzt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19769935.mp3",
+      "wav_sha256": "e3eb1dc388d85432c667b44e338085b60a85802dc6e9867899fd8fcc8fa5f4f2"
+    },
+    "covost_147": {
+      "sample": "covost_147",
+      "transcript": "The other fourteen campuses are two-year campuses referred to collectively as the University College.",
+      "german_translation": "Die anderen 14 Universit\u00e4tsgel\u00e4nde sind zweij\u00e4hrige Universit\u00e4tsgel\u00e4nde, die gemeinsam als University College bezeichnet werden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19249073.mp3",
+      "wav_sha256": "922f953ad868798f1f556330993ef4a2c6d66bba4107bf8c6fe62aa834aa70f3"
+    },
+    "covost_148": {
+      "sample": "covost_148",
+      "transcript": "One picture in the gallery shows how diligent slaves erect the statue of admiral Thompson.",
+      "german_translation": "Wie flei\u00dfige Sklaven die Statue von Admiral Thompson aufstellen zeigt ein Bild in der Galerie.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_356183.mp3",
+      "wav_sha256": "847f8a1eaf99521f9f2ae70986360ec8d5e1f31eef353a332cc2fd935ffa6251"
+    },
+    "covost_149": {
+      "sample": "covost_149",
+      "transcript": "Bitcoin mining can be done with graphics cards or with specialized hardware.",
+      "german_translation": "Bitcoin Mining kann mit Grafikkarten oder mit spezialisierter Hardware durchgef\u00fchrt werden.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18191384.mp3",
+      "wav_sha256": "4b5bf1634560efbe2835ce4ccd76ddea0ed7ddba319a63a6a3975223ab74a964"
+    },
+    "covost_150": {
+      "sample": "covost_150",
+      "transcript": "And at that I told him, and he took my place.",
+      "german_translation": "Und noch dazu habe ich es ihm gesagt, und er nahm meinen Platz ein.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_556929.mp3",
+      "wav_sha256": "de81dd687cdd92fe572892ebc58e335658b877c9d1127122fa8dc0ae98853b4e"
+    },
+    "covost_151": {
+      "sample": "covost_151",
+      "transcript": "Hold your nose to keep the smell from disabling your motor functions.",
+      "german_translation": "Halten Sie sich die Nase zu, um zu verhindern, dass der Geruch Ihre Motorik beeintr\u00e4chtigt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_10850.mp3",
+      "wav_sha256": "6244c136f355eddec086b9ef7b2d6bd5a256a7ce8cbc7dbd622d68c70a88db29"
+    },
+    "covost_152": {
+      "sample": "covost_152",
+      "transcript": "\"He claimed two wickets in England's only innings as Border were beaten comprehensively.\"",
+      "german_translation": "Er nahm zwei Wickets in Englands einzigen Innings in Anspruch, da Border umfangreich geschlagen wurde.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19596836.mp3",
+      "wav_sha256": "e917b72be6abdf44fbc940c24bac868403cf5cc1c7ef1f3aea1b33b570b0da36"
+    },
+    "covost_153": {
+      "sample": "covost_153",
+      "transcript": "Before entering politics Williams was a highly successful lawyer and businessman.",
+      "german_translation": "Williams war vor seinem Eintritt in die Politik ein sehr erfolgreicher Anwalt und Gesch\u00e4ftsmann.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18944256.mp3",
+      "wav_sha256": "8a6e8753212c17c1953cbf969df36cc668ddad7d33b88b4eab09f9fd265057f7"
+    },
+    "covost_154": {
+      "sample": "covost_154",
+      "transcript": "Tobias tried to inject contempt into his tone.",
+      "german_translation": "Tobias versuchte, in seinen Ton Verachtung zu bringen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_630075.mp3",
+      "wav_sha256": "7e23731284c797a4b6b842eb84988da6d64321b7e016f19cb8458b677006b16e"
+    },
+    "covost_155": {
+      "sample": "covost_155",
+      "transcript": "The great rulers found the squeaky grate was grating on their nerves.",
+      "german_translation": "Die gro\u00dfen Herrscher fanden heraus, dass das quietschende Gitter die Nerven aufrieb.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_458159.mp3",
+      "wav_sha256": "50edfbcd194b9a02ce600a26ec77d5488027371969433c1cfb865bdd78c67985"
+    },
+    "covost_156": {
+      "sample": "covost_156",
+      "transcript": "When the blinding dust had settled a bit, the boy trembled at what he saw.",
+      "german_translation": "Als sich der blendende Staub etwas gelegt hatte, zitterte der Junge vor dem, was er sah.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_662353.mp3",
+      "wav_sha256": "bf19e957d59bc91270eb19be47c60af487470e5b003dd331e5a9f2c395cd15cc"
+    },
+    "covost_157": {
+      "sample": "covost_157",
+      "transcript": "When the Midnight Shift apprehended him, he revealed his new origins.",
+      "german_translation": "Als ihn die Mitternachtsschicht erkannte, lie\u00df er seine Herkunft erkennen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19686833.mp3",
+      "wav_sha256": "3064e1ffc22f1dba55b6a90dc4000e4a09d9900695826caad1f9f5627e745de3"
+    },
+    "covost_158": {
+      "sample": "covost_158",
+      "transcript": "It is one of three Swedish prisons housing the most notorious and dangerous inmates.",
+      "german_translation": "Es ist eines von drei schwedischen Gef\u00e4ngnissen, in denen die ber\u00fcchtigtsten und gef\u00e4hrlichsten Insassen untergebracht sind.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19950105.mp3",
+      "wav_sha256": "69110426f74462cf0423b1187860f2793562f945211836255e1df563f73821c5"
+    },
+    "covost_159": {
+      "sample": "covost_159",
+      "transcript": "These extra cards were inserted randomly into packs.",
+      "german_translation": "Diese Zusatzkarten wurden wahllos in Pakete gesteckt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18778827.mp3",
+      "wav_sha256": "7267405bda712f123046827e66e1d3a657c8e054250a0269ec6931faaec92542"
+    },
+    "covost_160": {
+      "sample": "covost_160",
+      "transcript": "\"Those who don't learn from history are doomed to repeat it.\"",
+      "german_translation": "Wer nicht aus der Geschichte lernt, ist dazu verdammt, sie zu wiederholen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18139951.mp3",
+      "wav_sha256": "e3a0221920d3691eba68577b164846b3e28c76aafccc18d315aaf3fadec34007"
+    },
+    "covost_161": {
+      "sample": "covost_161",
+      "transcript": "What you eat today walks and talks tomorrow.",
+      "german_translation": "Was du heute isst, l\u00e4uft und redet morgen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18247590.mp3",
+      "wav_sha256": "124a3f79a78818d6ce7ffb92cb4fa507e393b2e78bba5d01597b12bc7287cb22"
+    },
+    "covost_162": {
+      "sample": "covost_162",
+      "transcript": "I could go on for days about the delicious wines produced in this part of the world.",
+      "german_translation": "\u00dcber die k\u00f6stlichen Weine, die in diesem Teil der Welt produziert werden, k\u00f6nnte ich tagelang sprechen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17922905.mp3",
+      "wav_sha256": "8e0a2896fc61b68f1d5ae55f5e605b166e56aac6a5a4acd8ec76fe7d0f17098a"
+    },
+    "covost_163": {
+      "sample": "covost_163",
+      "transcript": "The Act did not prohibit paying a representative to appear in court.",
+      "german_translation": "Das Gesetz verbietet nicht, einen Vertreter zu bezahlen, der vor Gericht erscheint.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19747437.mp3",
+      "wav_sha256": "b182b9bd7a70e18842cf570e670667d2ba9d25143efade0c3e6f4f2331ee50f4"
+    },
+    "covost_164": {
+      "sample": "covost_164",
+      "transcript": "Lombardi was born in Frugarolo, a small town in Piedmont.",
+      "german_translation": "Lombardi wurde in Frugarolo, einer kleinen Stadt im Piemont, geboren.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19973905.mp3",
+      "wav_sha256": "07ac0b0aab481f92a995537549bcbb4b991426e7c77827a2b0c750e42a33d5d7"
+    },
+    "covost_165": {
+      "sample": "covost_165",
+      "transcript": "Turpin succeeded Indira Samarasekera, who saw the university through a period of strong growth.",
+      "german_translation": "Turpin folgte Indira Samarasekera, die die Universit\u00e4t durch einen Zeitraum des starken Wachstums sah.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19637973.mp3",
+      "wav_sha256": "d6b48b351dfebe452e6c2310f39e29bcbd318333d5f14bb40eabd7a3a357c09c"
+    },
+    "covost_166": {
+      "sample": "covost_166",
+      "transcript": "Here I am, between my flock and my treasure, the boy thought.",
+      "german_translation": "Hier bin ich, zwischen meiner Herde und meinem Schatz, dachte der Junge.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_699466.mp3",
+      "wav_sha256": "1759bcc93dc73e73fdb43613a4cee48c1fe02014a22af0cd26e86016a8a3814f"
+    },
+    "covost_167": {
+      "sample": "covost_167",
+      "transcript": "\"I've done this before with VirtualBox with good results.\"",
+      "german_translation": "Ich habe das vorher bereits mit VirtualBox mit guten Resultaten gemacht.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_131269.mp3",
+      "wav_sha256": "9b5ff287436a740aa652b581fa197dea3df91b341a81a4332b1189cb8b5eca49"
+    },
+    "covost_168": {
+      "sample": "covost_168",
+      "transcript": "It then returns to the church, ascends at the altar and disappears.",
+      "german_translation": "Dann kehrt sie zur Kirche zur\u00fcck, steigt den Altar hinauf und verschwindet.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19477044.mp3",
+      "wav_sha256": "52677b39a71a69e1f62e0737a2a6d3275f56fa56efb39cde067e81467371cbd4"
+    },
+    "covost_169": {
+      "sample": "covost_169",
+      "transcript": "Initially, the weight loss was attained strictly by diet.",
+      "german_translation": "Der Gewichtsverlust wurde anf\u00e4nglich streng nach Di\u00e4t erreicht.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19618682.mp3",
+      "wav_sha256": "14df5818525dd86b6189e40c7094666d8852c44730acd4cb171bfb9262190097"
+    },
+    "covost_170": {
+      "sample": "covost_170",
+      "transcript": "The Beaver River briefly enters the east-central part of the township.",
+      "german_translation": "Der Beaver River tritt kurz in den \u00f6stlich-mittleren Teil der Gemeinde ein.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19547275.mp3",
+      "wav_sha256": "e8de3159e1e731a070106d3e151823f6921e6ea16da199e75bea7da3e23f74af"
+    },
+    "covost_171": {
+      "sample": "covost_171",
+      "transcript": "\"This bridge is unofficially referred to as \"\"Blackwater Bridge\"\" by Coalition Forces operating there.\"",
+      "german_translation": "Diese Br\u00fccke wird inoffiziell von Koalitionstruppen, die hier arbeiten, als \u201eBlackwater Bridge\u201c bezeichnet.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19118303.mp3",
+      "wav_sha256": "52565211c80b5db7545fbe085597eebb28cc20dd68cfcd65ba212964d5f410b3"
+    },
+    "covost_172": {
+      "sample": "covost_172",
+      "transcript": "\"\"\"This is the first phase of the job,\"\" he said.\"",
+      "german_translation": "\u201eDas ist die erste Phase der Arbeit\u201c, sagte er.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_3427.mp3",
+      "wav_sha256": "7362eb537829c23cd94cdaa15a5567b7c21b4d99eafc6bf01ed2e38b5c15ea45"
+    },
+    "covost_173": {
+      "sample": "covost_173",
+      "transcript": "\"The actor's authentic facial expression was convincing the jury.\"",
+      "german_translation": "Die authentische Mimik des Schauspielers \u00fcberzeugte die Jury.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_2611201.mp3",
+      "wav_sha256": "2ac9b670b79ab7f32c8d1c76b9e776867444f647145b7e2dd17000fcccda740a"
+    },
+    "covost_174": {
+      "sample": "covost_174",
+      "transcript": "All songs written by Neal Morse except where noted.",
+      "german_translation": "Alle von Neal Morse geschriebenen Songs, wenn nicht anders vermerkt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19451197.mp3",
+      "wav_sha256": "0039f06ec8891d3a7e92eda975bbe401155a4a7bfca604655169d0595c5eb44c"
+    },
+    "covost_175": {
+      "sample": "covost_175",
+      "transcript": "The Conservatives fell to seven seats provincially, and Kennedy remained an opposition member.",
+      "german_translation": "Die Konservativen fielen provinziell auf sieben Sitze, und Kennedy blieb Oppositionsmitglied.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19747785.mp3",
+      "wav_sha256": "979a6ba6a21da45c546004b69059103b4476a4440c9276ecf6c95707d0ef523f"
+    },
+    "covost_176": {
+      "sample": "covost_176",
+      "transcript": "The city took its name after one of these colonists, Phanagoras.",
+      "german_translation": "Ihren Namen erhielt die Stadt nach einem dieser Kolonisten, Phanagoras.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18714427.mp3",
+      "wav_sha256": "c9cb8a0c18ed104904dc5ac984ec73563e31e35974f95a05a395e143af803a4b"
+    },
+    "covost_177": {
+      "sample": "covost_177",
+      "transcript": "I was scared, but wasted no time in going out and crossing the bridge to the sand pits.",
+      "german_translation": "Ich hatte Angst, aber verschwendete keine Zeit damit herauszugehen und die Br\u00fccke zu den Sandgruben zu \u00fcberqueren.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_200392.mp3",
+      "wav_sha256": "cb4a44b01567d70d62cf86b9f680af22ca02540b80432a1d6d16dbc9e7610067"
+    },
+    "covost_178": {
+      "sample": "covost_178",
+      "transcript": "Due to its path, scientists theorized that Kohoutek was an Oort-cloud object.",
+      "german_translation": "Wissenschaftler theoretisierten aufgrund seines Weges, dass Kohoutek ein Oort-Cloud-Objekt war.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19816222.mp3",
+      "wav_sha256": "d56846c746ee9ecca7b9df68069008dc5c967e6a722c9c111883815293037151"
+    },
+    "covost_179": {
+      "sample": "covost_179",
+      "transcript": "A whiff of it will cure the most stubborn cold.",
+      "german_translation": "Ein Hauch davon wird die hartn\u00e4ckigste Erk\u00e4ltung heilen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18222295.mp3",
+      "wav_sha256": "b63c47d2e3df168844a54696f316b89a08fa959ecb606979825c62d31b052248"
+    },
+    "covost_180": {
+      "sample": "covost_180",
+      "transcript": "His hands were abraded and exhausted, but he listened to his heart.",
+      "german_translation": "Seine H\u00e4nde waren abgerieben und m\u00fcde, aber er h\u00f6rte auf sein Herz.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_98284.mp3",
+      "wav_sha256": "6dc06662ae72531bca92afb25405bb9f962db3ea88b41556af5d774cb1e32ea0"
+    },
+    "covost_181": {
+      "sample": "covost_181",
+      "transcript": "It is a tourist destination, and fishing, camping and other activities are permitted.",
+      "german_translation": "Es ist ein Urlaubsziel und Angeln, Campen sowie andere Aktivit\u00e4ten sind erlaubt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_18692861.mp3",
+      "wav_sha256": "e3cc8b98d7208e7cfc9d7d073dad5906dfbdf557fdbb203c8b3e84537b04ef89"
+    },
+    "covost_182": {
+      "sample": "covost_182",
+      "transcript": "\"\"\"Never to come on a green twig;\"\" not to get on in the world.\"",
+      "german_translation": "\u201eNie auf einen gr\u00fcnen Zweig kommen;\u201c nicht in der Welt zurechtkommen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17300202.mp3",
+      "wav_sha256": "98ba733b5ec51845dea6c3454c8e9f82559ec7694dd818d5679918083c3ec4c9"
+    },
+    "covost_183": {
+      "sample": "covost_183",
+      "transcript": "Their presence was necessary because of strong civil unrest in the area.",
+      "german_translation": "Ihre Anwesenheit war notwendig, aufgrund der starken b\u00fcrgerlichen Unruhen in der Gegend.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19596930.mp3",
+      "wav_sha256": "dacb86c3fa2330ceaadbd811f216ee74a92e4c86b4aef666cc8988febd20794d"
+    },
+    "covost_184": {
+      "sample": "covost_184",
+      "transcript": "The newspaper articles had prepared everyone for the reception of the idea.",
+      "german_translation": "Die Zeitungsartikel hatten jeden auf die Aufnahme des Konzepts vorbereitet.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_214166.mp3",
+      "wav_sha256": "231bf2a526473a20ecf2f558a864a5df817a4e2dad4f8efda94acf418ca83177"
+    },
+    "covost_185": {
+      "sample": "covost_185",
+      "transcript": "The Attock Campus has gained a commendable reputation in a short time.",
+      "german_translation": "Der Attock Campus hat in k\u00fcrzester Zeit einen anerkennenswerten Ruf erlangt.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19614753.mp3",
+      "wav_sha256": "733cd63e53f7498f1c0e9ee069928e3c8e4a7e6a46d8a4bf96dd62504c8fd5dd"
+    },
+    "covost_186": {
+      "sample": "covost_186",
+      "transcript": "Braddock Heights is part of the Middletown School District.",
+      "german_translation": "Braddock Heights ist Teil des Middletown School District.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19616280.mp3",
+      "wav_sha256": "c9dcc95c01e596c4f0e746b5257b1c127806c5ff17a71962717c2302bddd3709"
+    },
+    "covost_187": {
+      "sample": "covost_187",
+      "transcript": "men that are not included in the line, the reserve, Militia Never mind, Farewell",
+      "german_translation": "M\u00e4nner, die nicht eingeschlossen sind in der Linie, der Reserve, Milizarmee Never mind, Abschied",
+      "dataset": "covost",
+      "source_id": "common_voice_en_669288.mp3",
+      "wav_sha256": "26f5b26d2fe36389f9e4c33109c8598a311015f76966488cc4e31d7f4fab43ee"
+    },
+    "covost_188": {
+      "sample": "covost_188",
+      "transcript": "\"It's hard to compare something necessary and mundane with something I'm excited about.\"",
+      "german_translation": "Es ist schwer, etwas Notwendiges und Allt\u00e4gliches mit etwas zu vergleichen, auf das ich gespannt bin.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_250.mp3",
+      "wav_sha256": "ebc5ab938bda0ad88abd14ea7bcb4b946056d864172d4bf6f6b0ac3de587f865"
+    },
+    "covost_189": {
+      "sample": "covost_189",
+      "transcript": "There was also a prosperous manufacture of starch belonging to the Legrain family.",
+      "german_translation": "Es gab auch eine wohlhabende St\u00e4rkeherstellung, die der Familie Legrain geh\u00f6rte.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_20060201.mp3",
+      "wav_sha256": "1a9cc64e80047c6478d464f4eaa380827dc4d5aa176c72b130bd75257d882877"
+    },
+    "covost_190": {
+      "sample": "covost_190",
+      "transcript": "Miller later wrote that the strategy was faultless on paper.",
+      "german_translation": "Sp\u00e4ter schrieb Miller, dass die Strategie auf dem Papier fehlerlos sei.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19695254.mp3",
+      "wav_sha256": "84dca790cfec2c7285f08fa3a2fb632a58647e803d318e1bd3ad0d7d7d9c1ef9"
+    },
+    "covost_191": {
+      "sample": "covost_191",
+      "transcript": "Through Effingham it is Fayette Avenue and Willow Street.",
+      "german_translation": "Durch Effingham ist es Fayette Avenue und Willow Street.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19693201.mp3",
+      "wav_sha256": "79f2e6127ef52d0b8687869173b908dcf027667728e5e6bd4587dd1d3130154f"
+    },
+    "covost_192": {
+      "sample": "covost_192",
+      "transcript": "The artist made a mistake with the boundaries between Peru and Ecuador.",
+      "german_translation": "Der K\u00fcnstler irrte sich mit den Grenzen zwischen Peru und Ecuador.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19954083.mp3",
+      "wav_sha256": "40b9e5c66941eb2e261975fd155b719a0ce5dc2b5eafe4bcefdcd746d4939522"
+    },
+    "covost_193": {
+      "sample": "covost_193",
+      "transcript": "It grows along the borders of lakes, ponds and streams and in marshes.",
+      "german_translation": "Es w\u00e4chst entlang der Grenzen von Seen, Teichen sowie B\u00e4chen und in S\u00fcmpfen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19464263.mp3",
+      "wav_sha256": "b0b853dd1460c686a78802c1601a00f3acb50f7a96605845064bec8bf4a7d031"
+    },
+    "covost_194": {
+      "sample": "covost_194",
+      "transcript": "To her amazement, she found a supermarket trolley lying on the seabed.",
+      "german_translation": "Zu ihrer Verwunderung fand sie auf dem Meeresgrund einen Einkaufswagen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17270648.mp3",
+      "wav_sha256": "65d3f29671cf0e5fdf6897ac201a7eb60cbfe7e9144aa96aaf22eff6e7b28546"
+    },
+    "covost_195": {
+      "sample": "covost_195",
+      "transcript": "Toffee coated all the surfaces, it was disgustingly sticky.",
+      "german_translation": "Toffee bedeckte alle Oberfl\u00e4chen, es war erb\u00e4rmlich klebrig.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_17266332.mp3",
+      "wav_sha256": "564a688824859fbbe8a03600f7714773ee45ba1433c80d5b2931d9404f6131a7"
+    },
+    "covost_196": {
+      "sample": "covost_196",
+      "transcript": "I got drunk yesterday and thought I built a super computer.",
+      "german_translation": "Gestern habe ich mich betrunken und dachte, ich habe einen Supercomputer gebaut.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_546260.mp3",
+      "wav_sha256": "017c5a0ae540b05848261a69b0b13ca028dbc96d4cdb68fa10734d126a340261"
+    },
+    "covost_197": {
+      "sample": "covost_197",
+      "transcript": "\"Especially Liddell Hart wrote many books about the subject, partly propagating Fuller's theories.\"",
+      "german_translation": "Besonders Liddell Hart schrieb viele B\u00fccher \u00fcber das Thema und verbreitete teilweise Fullers Theorien.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_19326078.mp3",
+      "wav_sha256": "785d946f036102c4453aa77c061c5dd5dca5d009b710a07997ca25415c1bcdc8"
+    },
+    "covost_198": {
+      "sample": "covost_198",
+      "transcript": "I heard the land where the hobbits live, the Shire, has actually been filmed in New Zealand.",
+      "german_translation": "Ich habe geh\u00f6rt, dass das Land, in dem die Hobbits leben, das Auenland, tats\u00e4chlich in Neuseeland gefilmt wurde.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_287747.mp3",
+      "wav_sha256": "70970e454fd36e1821d69a73e6635a86cef90ad862b17290bc830e97c2858a5f"
+    },
+    "covost_199": {
+      "sample": "covost_199",
+      "transcript": "John looked out the window of the show-house, happy he had mortgage approval, but worried about the repayments.",
+      "german_translation": "John schaute aus dem Schaufenster Ausstellungshauses, froh, dass er eine Hypothekengenehmigung hatte, aber besorgt \u00fcber die R\u00fcckzahlungen.",
+      "dataset": "covost",
+      "source_id": "common_voice_en_12163032.mp3",
+      "wav_sha256": "bb5a9babb5393bad0c516822d0cb20f064bb7b4d7c797637a0ea71794529b645"
+    }
+  },
+  "completed": 5,
+  "python": "3.11.16",
+  "models": "Zero-Ping (Lucabr01/Zero-Ping), Whisper Base (CPU INT8), NLLB-200 distilled 600M"
+}
